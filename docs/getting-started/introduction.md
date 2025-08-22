@@ -1,15 +1,15 @@
-# Introduction to Physical Computing
+# Introdução à Computação Física
 
-Physical computing is the art of creating interactive systems that can sense and respond to the physical world. By combining microcontrollers, sensors, and actuators, we can build devices that bridge the digital and physical realms.
+Computação física é a arte de criar sistemas interativos que podem sentir e responder ao mundo físico. Combinando microcontroladores, sensores e atuadores, podemos construir dispositivos que conectam os mundos digital e físico.
 
-## What is Physical Computing?
+## O que é Computação Física?
 
-Physical computing involves:
+Computação física envolve:
 
-- **Sensing**: Reading data from the environment (temperature, light, motion)
-- **Processing**: Making decisions based on sensor data
-- **Acting**: Controlling physical outputs (lights, motors, displays)
-- **Communicating**: Sharing data with other devices or the internet
+- **Sensoriamento**: Lendo dados do ambiente (temperatura, luz, movimento)
+- **Processamento**: Tomando decisões baseadas nos dados dos sensores
+- **Atuação**: Controlando saídas físicas (luzes, motores, displays)
+- **Comunicação**: Compartilhando dados com outros dispositivos ou internet
 
 ```mermaid
 graph LR

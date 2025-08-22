@@ -1,68 +1,68 @@
-# Wokwi Online Simulator Guide
+# Guia do Simulador Online Wokwi
 
-Wokwi is a powerful online electronics simulator that allows you to build and test ESP32 projects directly in your web browser. It's perfect for learning, prototyping, and sharing projects without needing physical hardware.
+Wokwi é um poderoso simulador de eletrônica online que permite construir e testar projetos ESP32 diretamente no seu navegador web. É perfeito para aprender, prototipar e compartilhar projetos sem precisar de hardware físico.
 
-## Getting Started with Wokwi
+## Começando com o Wokwi
 
-### What is Wokwi?
+### O que é o Wokwi?
 
-Wokwi is a comprehensive online simulator for Arduino, ESP32, and other microcontrollers that provides:
+Wokwi é um simulador online abrangente para Arduino, ESP32 e outros microcontroladores que fornece:
 
-- **Virtual Hardware**: Extensive library of components including ESP32, sensors, displays, and actuators
-- **Code Editor**: Built-in editor with syntax highlighting and autocomplete
-- **Real-time Simulation**: Components respond exactly like real hardware
-- **Debugging Tools**: Serial monitor, logic analyzer, and oscilloscope
-- **Sharing**: Easy project sharing with embedded links
+- **Hardware Virtual**: Biblioteca extensa de componentes incluindo ESP32, sensores, displays e atuadores
+- **Editor de Código**: Editor integrado com destaque de sintaxe e autocompletar
+- **Simulação em Tempo Real**: Componentes respondem exatamente como hardware real
+- **Ferramentas de Depuração**: Monitor serial, analisador lógico e osciloscópio
+- **Compartilhamento**: Compartilhamento fácil de projetos com links incorporados
 
-### Creating Your First Project
+### Criando Seu Primeiro Projeto
 
-1. **Visit Wokwi**: Go to [wokwi.com](https://wokwi.com)
-2. **Choose Template**: Select "ESP32" > "MicroPython ESP32"
-3. **Build Circuit**: Drag components from the parts library
-4. **Write Code**: Use the built-in MicroPython editor
-5. **Run Simulation**: Click the green play button
+1. **Visite o Wokwi**: Vá para [wokwi.com](https://wokwi.com)
+2. **Escolha Template**: Selecione "ESP32" > "MicroPython ESP32"
+3. **Construa o Circuito**: Arraste componentes da biblioteca de peças
+4. **Escreva Código**: Use o editor MicroPython integrado
+5. **Execute a Simulação**: Clique no botão play verde
 
-## Components Available
+## Componentes Disponíveis
 
-### Microcontrollers
+### Microcontroladores
 - ESP32 DevKit v1
 - ESP32-S2 DevKit
 - ESP32-S3 DevKit
 - ESP32-C3 DevKit
 
-### Sensors and Input Devices
-- DHT22 (Temperature/Humidity)
-- Ultrasonic sensor (HC-SR04)
-- PIR motion sensor
-- Light sensor (LDR)
-- Push buttons and switches
-- Potentiometers
-- Rotary encoders
+### Sensores e Dispositivos de Entrada
+- DHT22 (Temperatura/Umidade)
+- Sensor ultrassônico (HC-SR04)
+- Sensor de movimento PIR
+- Sensor de luz (LDR)
+- Botões e chaves
+- Potenciômetros
+- Encoders rotatórios
 
-### Displays and Outputs
-- OLED displays (SSD1306)
-- LCD displays (16x2, 20x4)
-- 7-segment displays
-- NeoPixel LED strips
-- Regular LEDs
-- Buzzers and speakers
+### Displays e Saídas
+- Displays OLED (SSD1306)
+- Displays LCD (16x2, 20x4)
+- Displays de 7 segmentos
+- Fitas LED NeoPixel
+- LEDs regulares
+- Buzzers e alto-falantes
 
-### Communication Modules
-- WiFi (built into ESP32)
-- Bluetooth (built into ESP32)
-- I2C and SPI devices
+### Módulos de Comunicação
+- WiFi (integrado no ESP32)
+- Bluetooth (integrado no ESP32)
+- Dispositivos I2C e SPI
 
-## Example: LED Blink Project
+## Exemplo: Projeto LED Piscante
 
-Here's how to create a simple LED blinking project:
+Veja como criar um projeto simples de LED piscante:
 
-### Circuit Setup
-1. Add ESP32 board to workspace
-2. Add LED component
-3. Connect LED anode (long leg) to GPIO2
-4. Connect LED cathode to GND through 220Ω resistor
+### Configuração do Circuito
+1. Adicione placa ESP32 ao espaço de trabalho
+2. Adicione componente LED
+3. Conecte ânodo do LED (perna longa) ao GPIO2
+4. Conecte cátodo do LED ao GND através do resistor 220Ω
 
-### MicroPython Code
+### Código MicroPython
 ```python
 from machine import Pin
 import time

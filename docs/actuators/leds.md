@@ -1,20 +1,20 @@
-# LEDs and LED Control with ESP32
+# LEDs e Controle de LED com ESP32
 
-LEDs (Light Emitting Diodes) are fundamental components for visual feedback, status indication, and lighting effects in physical computing projects. This comprehensive guide covers basic LED control to advanced techniques with ESP32 and MicroPython.
+LEDs (Diodos Emissores de Luz) são componentes fundamentais para feedback visual, indicação de status e efeitos de iluminação em projetos de computação física. Este guia abrangente cobre controle básico de LED até técnicas avançadas com ESP32 e MicroPython.
 
-## LED Basics
+## Básicos do LED
 
-LEDs are semiconductor devices that emit light when current flows through them in the forward direction. Understanding LED characteristics is crucial for proper implementation.
+LEDs são dispositivos semicondutores que emitem luz quando corrente flui através deles na direção direta. Entender as características do LED é crucial para implementação adequada.
 
-### LED Specifications
+### Especificações do LED
 
-| Parameter | Typical Values |
-|-----------|----------------|
-| Forward Voltage | Red: 1.8-2.2V, Blue/Green/White: 3.0-3.4V |
-| Forward Current | 20mA (maximum), 10-15mA (recommended) |
-| Lifespan | 50,000+ hours |
-| Efficiency | High (most energy converted to light) |
-| Response Time | Nanoseconds (instant on/off) |
+| Parâmetro | Valores Típicos |
+|-----------|------------------|
+| Tensão Direta | Vermelho: 1.8-2.2V, Azul/Verde/Branco: 3.0-3.4V |
+| Corrente Direta | 20mA (máximo), 10-15mA (recomendado) |
+| Vida Útil | 50.000+ horas |
+| Eficiência | Alta (maior parte da energia convertida em luz) |
+| Tempo de Resposta | Nanossegundos (liga/desliga instantâneo) |
 
 ```mermaid
 graph TB

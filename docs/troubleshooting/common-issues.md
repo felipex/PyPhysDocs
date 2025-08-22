@@ -1,52 +1,52 @@
-# Common ESP32 Issues and Solutions
+# Problemas Comuns do ESP32 e Soluções
 
-This guide covers the most frequent problems encountered when working with ESP32 and MicroPython, along with step-by-step solutions.
+Este guia cobre os problemas mais frequentes encontrados ao trabalhar com ESP32 e MicroPython, junto com soluções passo-a-passo.
 
-## Connection and Programming Issues
+## Problemas de Conexão e Programação
 
-### ESP32 Not Detected by Computer
+### ESP32 Não Detectado pelo Computador
 
-**Symptoms**: ESP32 doesn't appear in device manager or as a serial port.
+**Sintomas**: ESP32 não aparece no gerenciador de dispositivos ou como porta serial.
 
-**Causes & Solutions**:
+**Causas e Soluções**:
 
-1. **Missing USB Drivers**
+1. **Drivers USB Ausentes**
    ```bash
-   # Download and install CP210x or CH340 drivers
-   # Check Device Manager (Windows) or dmesg (Linux)
+   # Baixe e instale drivers CP210x ou CH340
+   # Verifique Gerenciador de Dispositivos (Windows) ou dmesg (Linux)
    ```
 
-2. **Faulty USB Cable**
-   - Try a different USB cable
-   - Ensure cable supports data transfer (not just power)
+2. **Cabo USB Defeituoso**
+   - Tente um cabo USB diferente
+   - Certifique-se que o cabo suporta transferência de dados (não apenas energia)
 
-3. **USB Port Issues**
-   - Try different USB ports
-   - Use USB 2.0 port if USB 3.0 causes issues
+3. **Problemas da Porta USB**
+   - Tente portas USB diferentes
+   - Use porta USB 2.0 se USB 3.0 causar problemas
 
-4. **Hardware Problem**
-   - Check power LED on ESP32
-   - Verify 3.3V power supply
-   - Test with known working ESP32
+4. **Problema de Hardware**
+   - Verifique LED de alimentação no ESP32
+   - Verifique fonte de alimentação 3.3V
+   - Teste com ESP32 sabidamente funcionando
 
-### Cannot Flash Firmware
+### Não Consegue Gravar Firmware
 
-**Symptoms**: `esptool.py` fails with timeout or connection errors.
+**Sintomas**: `esptool.py` falha com timeout ou erros de conexão.
 
-**Solutions**:
+**Soluções**:
 
-1. **Enter Download Mode**
+1. **Entrar no Modo Download**
    ```bash
-   # Method 1: Hold BOOT button while pressing RESET
-   # Method 2: Connect GPIO0 to GND during reset
+   # Método 1: Segure botão BOOT enquanto pressiona RESET
+   # Método 2: Conecte GPIO0 ao GND durante reset
    ```
 
-2. **Correct Port and Baud Rate**
+2. **Porta e Taxa de Baud Corretas**
    ```bash
-   # Check available ports
+   # Verificar portas disponíveis
    python -m serial.tools.list_ports
    
-   # Use correct port
+   # Usar porta correta
    esptool.py --port /dev/ttyUSB0 --baud 115200 chip_id
    ```
 

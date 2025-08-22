@@ -1,10 +1,10 @@
-# WiFi Communication with ESP32
+# Comunicação WiFi com ESP32
 
-The ESP32's built-in WiFi capability makes it ideal for IoT projects. This comprehensive guide covers WiFi connection, network communication, and practical applications using MicroPython.
+A capacidade WiFi integrada do ESP32 o torna ideal para projetos IoT. Este guia abrangente cobre conexão WiFi, comunicação de rede e aplicações práticas usando MicroPython.
 
-## WiFi Overview
+## Visão Geral do WiFi
 
-The ESP32 supports IEEE 802.11 b/g/n WiFi with both Station (STA) and Access Point (AP) modes.
+O ESP32 suporta WiFi IEEE 802.11 b/g/n com modos Station (STA) e Access Point (AP).
 
 ```mermaid
 graph TB

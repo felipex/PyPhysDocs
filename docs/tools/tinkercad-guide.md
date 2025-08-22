@@ -1,29 +1,29 @@
-# Tinkercad Circuits Guide
+# Guia do Tinkercad Circuits
 
-Tinkercad Circuits is a free, browser-based electronics simulator that's perfect for beginners to learn circuit design and Arduino programming. While it doesn't directly support ESP32, the concepts and circuits you learn translate perfectly to ESP32 development.
+Tinkercad Circuits é um simulador de eletrônica gratuito, baseado em navegador, que é perfeito para iniciantes aprenderem design de circuitos e programação Arduino. Embora não suporte ESP32 diretamente, os conceitos e circuitos que você aprende se traduzem perfeitamente para desenvolvimento ESP32.
 
-## Getting Started with Tinkercad
+## Começando com o Tinkercad
 
-### What is Tinkercad Circuits?
+### O que é o Tinkercad Circuits?
 
-Tinkercad Circuits is part of Autodesk's Tinkercad platform, offering:
+Tinkercad Circuits é parte da plataforma Tinkercad da Autodesk, oferecendo:
 
-- **Visual Circuit Builder**: Drag-and-drop interface for building circuits
-- **Arduino Simulation**: Built-in Arduino Uno simulator
-- **Code Blocks**: Visual programming with drag-and-drop blocks
-- **Text Code**: Write Arduino C++ code directly
-- **Real-time Simulation**: Components respond like real hardware
-- **Educational Focus**: Designed specifically for learning
+- **Construtor Visual de Circuitos**: Interface arrastar-e-soltar para construir circuitos
+- **Simulação Arduino**: Simulador Arduino Uno integrado
+- **Blocos de Código**: Programação visual com blocos arrastar-e-soltar
+- **Código Texto**: Escreva código Arduino C++ diretamente
+- **Simulação Tempo Real**: Componentes respondem como hardware real
+- **Foco Educacional**: Projetado especificamente para aprendizado
 
-### Creating Your First Circuit
+### Criando Seu Primeiro Circuito
 
-1. **Visit Tinkercad**: Go to [tinkercad.com](https://www.tinkercad.com)
-2. **Create Account**: Free registration required
-3. **Start New Circuit**: Click "Circuits" > "Create new Circuit"
-4. **Add Components**: Drag from component panel
-5. **Make Connections**: Click and drag to create wires
-6. **Add Code**: Use code editor or blocks
-7. **Start Simulation**: Click "Start Simulation"
+1. **Visite Tinkercad**: Vá para [tinkercad.com](https://www.tinkercad.com)
+2. **Crie Conta**: Registro gratuito necessário
+3. **Inicie Novo Circuito**: Clique "Circuits" > "Create new Circuit"
+4. **Adicione Componentes**: Arraste do painel de componentes
+5. **Faça Conexões**: Clique e arraste para criar fios
+6. **Adicione Código**: Use editor de código ou blocos
+7. **Inicie Simulação**: Clique "Start Simulation"
 
 ## Available Components
 

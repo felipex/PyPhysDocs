@@ -1,64 +1,64 @@
-# Physical Computing with ESP32 and MicroPython
+# Computação Física com ESP32 e MicroPython
 
-Welcome to the comprehensive guide for physical computing using the ESP32 microcontroller and MicroPython programming language. This documentation will take you from basic concepts to advanced IoT projects.
+Bem-vindo ao guia completo sobre computação física usando o microcontrolador ESP32 e a linguagem de programação MicroPython. Esta documentação irá levá-lo desde conceitos básicos até projetos IoT avançados.
 
-## What You'll Learn
+## O que Você Aprenderá
 
-!!! info "Course Overview"
-    This guide covers everything from setting up your development environment to building complex IoT projects with sensors, actuators, and wireless communication.
+!!! info "Visão Geral do Curso"
+    Este guia cobre tudo desde configurar seu ambiente de desenvolvimento até construir projetos IoT complexos com sensores, atuadores e comunicação sem fio.
 
-### 🚀 Getting Started
-- [Introduction to Physical Computing](getting-started/introduction.md)
-- [Setting up Your Development Environment](getting-started/setup-environment.md)
-- [Your First ESP32 Project](getting-started/first-project.md)
+### 🚀 Primeiros Passos
+- [Introdução à Computação Física](getting-started/introduction.md)
+- [Configurando Seu Ambiente de Desenvolvimento](getting-started/setup-environment.md)
+- [Seu Primeiro Projeto ESP32](getting-started/first-project.md)
 
-### 🔧 Fundamentals
-- [ESP32 Microcontroller Overview](fundamentals/esp32-overview.md)
-- [MicroPython Programming Basics](fundamentals/micropython-basics.md)
-- [Understanding GPIO Pins](fundamentals/gpio-pins.md)
-- [Digital and Analog I/O](fundamentals/digital-io.md)
+### 🔧 Fundamentos
+- [Visão Geral do Microcontrolador ESP32](fundamentals/esp32-overview.md)
+- [Básico de Programação MicroPython](fundamentals/micropython-basics.md)
+- [Entendendo os Pinos GPIO](fundamentals/gpio-pins.md)
+- [Entrada e Saída Digital e Analógica](fundamentals/digital-io.md)
 
-### 📡 Sensors & Actuators
-- [Working with Temperature Sensors](sensors/temperature-sensors.md)
-- [Controlling LEDs and Motors](actuators/leds.md)
-- [Wireless Communication](communication/wifi.md)
+### 📡 Sensores e Atuadores
+- [Trabalhando com Sensores de Temperatura](sensors/temperature-sensors.md)
+- [Controlando LEDs e Motores](actuators/leds.md)
+- [Comunicação Sem Fio](communication/wifi.md)
 
-### 🏗️ Real-World Projects
-- [Build a Weather Station](projects/weather-station.md)
-- [Smart Home Controller](projects/smart-home.md)
-- [IoT Dashboard](projects/iot-dashboard.md)
+### 🏗️ Projetos do Mundo Real
+- [Construa uma Estação Meteorológica](projects/weather-station.md)
+- [Controlador de Casa Inteligente](projects/smart-home.md)
+- [Painel IoT](projects/iot-dashboard.md)
 
-### 🛠️ Development Tools
-- [Wokwi Online Simulator](tools/wokwi-guide.md)
-- [Tinkercad Circuits](tools/tinkercad-guide.md)
+### 🛠️ Ferramentas de Desenvolvimento
+- [Simulador Online Wokwi](tools/wokwi-guide.md)
+- [Circuitos Tinkercad](tools/tinkercad-guide.md)
 
-## Why ESP32 + MicroPython?
+## Por que ESP32 + MicroPython?
 
-### ESP32 Advantages
-- **Dual-core processor** for multitasking
-- **Built-in WiFi and Bluetooth** connectivity
-- **Rich GPIO options** with ADC, DAC, PWM
-- **Low power consumption** for battery projects
-- **Affordable and accessible** hardware
+### Vantagens do ESP32
+- **Processador dual-core** para multitarefa
+- **WiFi e Bluetooth integrados** para conectividade
+- **Opções GPIO ricas** com ADC, DAC, PWM
+- **Baixo consumo de energia** para projetos com bateria
+- **Hardware acessível e barato**
 
-### MicroPython Benefits
-- **Python syntax** - easy to learn and use
-- **Interactive REPL** for quick testing
-- **Rich libraries** for sensors and communication
-- **Rapid prototyping** capabilities
-- **Great for education** and beginners
+### Benefícios do MicroPython
+- **Sintaxe Python** - fácil de aprender e usar
+- **REPL interativo** para testes rápidos
+- **Bibliotecas ricas** para sensores e comunicação
+- **Capacidades de prototipagem rápida**
+- **Ótimo para educação** e iniciantes
 
-## Quick Start
+## Início Rápido
 
 ```python
-# Your first MicroPython program on ESP32
+# Seu primeiro programa MicroPython no ESP32
 from machine import Pin
 import time
 
-# Create LED object on pin 2
+# Cria objeto LED no pino 2
 led = Pin(2, Pin.OUT)
 
-# Blink the LED
+# Pisca o LED
 while True:
     led.on()
     time.sleep(0.5)

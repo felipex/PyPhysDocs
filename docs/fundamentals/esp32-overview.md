@@ -1,27 +1,27 @@
-# ESP32 Microcontroller Overview
+# Visão Geral do Microcontrolador ESP32
 
-The ESP32 is a powerful, low-cost microcontroller that has revolutionized IoT and physical computing projects. This comprehensive overview covers everything you need to know about the ESP32's capabilities and architecture.
+O ESP32 é um microcontrolador poderoso e de baixo custo que revolucionou projetos IoT e de computação física. Esta visão geral abrangente cobre tudo que você precisa saber sobre as capacidades e arquitetura do ESP32.
 
-## What is the ESP32?
+## O que é o ESP32?
 
-The ESP32 is a series of low-cost, low-power system-on-chip (SoC) microcontrollers with integrated Wi-Fi and Bluetooth capabilities. Developed by Espressif Systems, it's designed for a wide range of applications from sensor networks to complex IoT devices.
+O ESP32 é uma série de microcontroladores system-on-chip (SoC) de baixo custo e baixo consumo com capacidades integradas de Wi-Fi e Bluetooth. Desenvolvido pela Espressif Systems, foi projetado para uma ampla gama de aplicações desde redes de sensores até dispositivos IoT complexos.
 
-### Key Specifications
+### Especificações Principais
 
-| Feature | Specification |
+| Recurso | Especificação |
 |---------|---------------|
 | **CPU** | Dual-core Xtensa 32-bit LX6 @ 160/240 MHz |
-| **Memory** | 520 KB SRAM, 4 MB Flash (typical) |
+| **Memória** | 520 KB SRAM, 4 MB Flash (típico) |
 | **Wi-Fi** | 802.11 b/g/n (2.4 GHz) |
-| **Bluetooth** | v4.2 BR/EDR and BLE |
-| **GPIO** | Up to 34 programmable pins |
-| **ADC** | 12-bit, up to 18 channels |
-| **DAC** | 8-bit, 2 channels |
-| **PWM** | 16 channels |
-| **Operating Voltage** | 2.2V to 3.6V |
-| **Operating Temperature** | -40°C to +85°C |
+| **Bluetooth** | v4.2 BR/EDR e BLE |
+| **GPIO** | Até 34 pinos programáveis |
+| **ADC** | 12-bit, até 18 canais |
+| **DAC** | 8-bit, 2 canais |
+| **PWM** | 16 canais |
+| **Tensão de Operação** | 2.2V a 3.6V |
+| **Temperatura de Operação** | -40°C a +85°C |
 
-## ESP32 Architecture
+## Arquitetura do ESP32
 
 ```mermaid
 graph TB

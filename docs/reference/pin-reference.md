@@ -1,17 +1,17 @@
-# ESP32 Pin Reference Guide
+# Guia de Referência de Pinos ESP32
 
-Complete pin reference for ESP32 development boards with detailed specifications and usage recommendations.
+Referência completa de pinos para placas de desenvolvimento ESP32 com especificações detalhadas e recomendações de uso.
 
-## ESP32 DevKit v1 Pinout
+## Pinout ESP32 DevKit v1
 
-### GPIO Pin Map
+### Mapa de Pinos GPIO
 
-| Pin | GPIO | Function | Input | Output | ADC | DAC | Touch | Notes |
-|-----|------|----------|-------|--------|-----|-----|-------|-------|
-| 1 | 3V3 | Power | - | - | - | - | - | 3.3V output |
-| 2 | GND | Ground | - | - | - | - | - | Ground |
-| 3 | GPIO0 | Digital | ✓ | ✓ | - | - | ✓ | Boot button, strapping pin |
-| 4 | GPIO2 | Digital | ✓ | ✓ | ADC2_2 | - | ✓ | Built-in LED, strapping pin |
+| Pino | GPIO | Função | Entrada | Saída | ADC | DAC | Touch | Notas |
+|------|------|--------|---------|-------|-----|-----|-------|-------|
+| 1 | 3V3 | Alimentação | - | - | - | - | - | Saída 3.3V |
+| 2 | GND | Terra | - | - | - | - | - | Terra |
+| 3 | GPIO0 | Digital | ✓ | ✓ | - | - | ✓ | Botão boot, pino strapping |
+| 4 | GPIO2 | Digital | ✓ | ✓ | ADC2_2 | - | ✓ | LED integrado, pino strapping |
 | 5 | GPIO4 | Digital | ✓ | ✓ | ADC2_0 | - | ✓ | - |
 | 6 | GPIO5 | Digital | ✓ | ✓ | - | - | - | Strapping pin |
 | 7 | GPIO12 | Digital | ✓ | ✓ | ADC2_5 | - | ✓ | Strapping pin |
@@ -39,22 +39,22 @@ Complete pin reference for ESP32 development boards with detailed specifications
 | 29 | VP | Analog | ✓ | - | ADC1_3 | - | - | VP/VN differential |
 | 30 | EN | Reset | - | - | - | - | - | Reset button |
 
-## Special Pin Functions
+## Funções Especiais dos Pinos
 
-### Strapping Pins
-These pins determine boot mode and should be handled carefully:
+### Pinos Strapping
+Estes pinos determinam o modo de boot e devem ser manuseados com cuidado:
 
-| Pin | Default | Boot Mode Function |
-|-----|---------|-------------------|
-| GPIO0 | HIGH | LOW = Download mode, HIGH = Flash boot |
-| GPIO2 | LOW | Must be LOW during boot |
-| GPIO5 | HIGH | Controls SDIO Slave timing |
-| GPIO12 | LOW | Selects flash voltage (LOW=3.3V) |
-| GPIO15 | HIGH | Silences debug output |
+| Pino | Padrão | Função Modo Boot |
+|------|--------|------------------|
+| GPIO0 | HIGH | LOW = Modo download, HIGH = Boot flash |
+| GPIO2 | LOW | Deve estar LOW durante boot |
+| GPIO5 | HIGH | Controla timing SDIO Slave |
+| GPIO12 | LOW | Seleciona tensão flash (LOW=3.3V) |
+| GPIO15 | HIGH | Silencia saída debug |
 
-### ADC Channels
+### Canais ADC
 
-**ADC1 (WiFi compatible):**
+**ADC1 (compatível com WiFi):**
 - GPIO32 (ADC1_4)
 - GPIO33 (ADC1_5)  
 - GPIO34 (ADC1_6)
@@ -62,7 +62,7 @@ These pins determine boot mode and should be handled carefully:
 - GPIO36/VP (ADC1_0)
 - GPIO39/VN (ADC1_3)
 
-**ADC2 (conflicts with WiFi):**
+**ADC2 (conflita com WiFi):**
 - GPIO0, GPIO2, GPIO4, GPIO12-15, GPIO25-27
 
 ### DAC Outputs

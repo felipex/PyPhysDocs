@@ -1,30 +1,30 @@
-# MicroPython Basics for ESP32
+# Básicos do MicroPython para ESP32
 
-MicroPython brings the simplicity and power of Python to microcontrollers. This guide covers MicroPython fundamentals specifically for ESP32 development, including syntax, built-in modules, and hardware interaction.
+O MicroPython traz a simplicidade e poder do Python para microcontroladores. Este guia cobre os fundamentos do MicroPython especificamente para desenvolvimento ESP32, incluindo sintaxe, módulos integrados e interação com hardware.
 
-## What is MicroPython?
+## O que é MicroPython?
 
-MicroPython is a lean and efficient implementation of Python 3 designed for microcontrollers and embedded systems. It provides most of Python's standard features while adding hardware-specific capabilities.
+MicroPython é uma implementação eficiente e enxuta do Python 3 projetada para microcontroladores e sistemas embarcados. Fornece a maioria dos recursos padrão do Python enquanto adiciona capacidades específicas de hardware.
 
-### Key Features
+### Recursos Principais
 
-- **Python 3 compatibility**: Familiar syntax and semantics
-- **Interactive REPL**: Real-time code execution and testing
-- **Hardware abstraction**: Simple APIs for GPIO, ADC, PWM, etc.
-- **Built-in modules**: Network, time, math, and more
-- **Memory efficiency**: Optimized for constrained environments
+- **Compatibilidade Python 3**: Sintaxe e semântica familiar
+- **REPL Interativo**: Execução e teste de código em tempo real
+- **Abstração de Hardware**: APIs simples para GPIO, ADC, PWM, etc.
+- **Módulos Integrados**: Network, time, math e muito mais
+- **Eficiência de Memória**: Otimizado para ambientes restritos
 
-## Getting Started with the REPL
+## Começando com o REPL
 
-The REPL (Read-Eval-Print Loop) is your primary interface for MicroPython development:
+O REPL (Read-Eval-Print Loop) é sua interface principal para desenvolvimento MicroPython:
 
-### Connecting to REPL
+### Conectando ao REPL
 
-Using your favorite terminal or IDE:
+Usando seu terminal ou IDE favorito:
 
 ```bash
-# Using screen (Linux/macOS)
+# Usando screen (Linux/macOS)
 screen /dev/ttyUSB0 115200
 
-# Using PuTTY (Windows)
-# Set connection type to Serial, speed to 115200
+# Usando PuTTY (Windows)
+# Configure tipo de conexão para Serial, velocidade 115200

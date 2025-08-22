@@ -1,10 +1,10 @@
-# Temperature Sensors with ESP32
+# Sensores de Temperatura com ESP32
 
-Temperature sensing is fundamental to many IoT and physical computing projects. This comprehensive guide covers various temperature sensor types, interfacing methods, and practical applications with ESP32 and MicroPython.
+Sensoriamento de temperatura é fundamental para muitos projetos IoT e de computação física. Este guia abrangente cobre vários tipos de sensores de temperatura, métodos de interface e aplicações práticas com ESP32 e MicroPython.
 
-## Temperature Sensor Types Overview
+## Visão Geral dos Tipos de Sensores de Temperatura
 
-Different sensors suit different applications based on accuracy, range, interface, and cost requirements.
+Diferentes sensores servem para diferentes aplicações baseadas em precisão, alcance, interface e requisitos de custo.
 
 ```mermaid
 graph TB

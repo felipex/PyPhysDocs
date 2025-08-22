@@ -1,50 +1,50 @@
-# Smart Home Controller Project
+# Projeto Controlador Casa Inteligente
 
-<div class="difficulty-badge difficulty-advanced">Advanced</div>
+<div class="difficulty-badge difficulty-advanced">Avançado</div>
 
-Build a comprehensive smart home automation system that controls lights, monitors environmental conditions, and provides remote access via a web interface and mobile app integration.
+Construa um sistema abrangente de automação residencial inteligente que controla luzes, monitora condições ambientais e fornece acesso remoto via interface web e integração com aplicativo móvel.
 
-## Project Overview
+## Visão Geral do Projeto
 
-**What you'll build**: A central smart home controller with web interface, sensor monitoring, device control, and automation rules.
+**O que você construirá**: Um controlador central de casa inteligente com interface web, monitoramento de sensores, controle de dispositivos e regras de automação.
 
-**Skills you'll learn**:
-- Web server development
-- Home automation protocols
-- Real-time communication (WebSockets)
-- Mobile app integration
-- Database management
-- Security and authentication
-- Automation logic and scheduling
+**Habilidades que você aprenderá**:
+- Desenvolvimento de servidor web
+- Protocolos de automação residencial
+- Comunicação tempo real (WebSockets)
+- Integração com aplicativo móvel
+- Gerenciamento de banco de dados
+- Segurança e autenticação
+- Lógica de automação e agendamento
 
-**Estimated time**: 8-12 hours
+**Tempo estimado**: 8-12 horas
 
-### Components Required
+### Componentes Necessários
 
 <div class="hw-requirements">
 
-**Essential Components:**
-- ESP32 development board
-- Relay module (4-channel)
-- DHT22 temperature/humidity sensor
-- PIR motion sensor
-- LDR (Light Dependent Resistor)
-- RGB LED strip or individual LEDs
-- Push buttons (2-3 pieces)
-- OLED display (0.96" SSD1306)
-- microSD card module (optional)
-- Breadboard and jumper wires
+**Componentes Essenciais:**
+- Placa de desenvolvimento ESP32
+- Módulo relé (4 canais)
+- Sensor temperatura/umidade DHT22
+- Sensor de movimento PIR
+- LDR (Resistor Dependente de Luz)
+- Fita LED RGB ou LEDs individuais
+- Botões (2-3 peças)
+- Display OLED (0.96" SSD1306)
+- Módulo cartão microSD (opcional)
+- Protoboard e fios jumper
 
-**Home Integration:**
-- AC/DC relay modules for high-voltage switching
-- Smart plugs for existing devices
-- LED strips for ambient lighting
-- Door/window sensors
-- Smoke/gas sensors
+**Integração Residencial:**
+- Módulos relé AC/DC para chaveamento alta tensão
+- Tomadas inteligentes para dispositivos existentes
+- Fitas LED para iluminação ambiente
+- Sensores porta/janela
+- Sensores fumaça/gás
 
 </div>
 
-## System Architecture
+## Arquitetura do Sistema
 
 ```mermaid
 graph TB

@@ -1,6 +1,6 @@
-site_name: Physical Computing with ESP32 and MicroPython
-site_description: A comprehensive guide to physical computing using ESP32 microcontroller and MicroPython programming
-site_author: Physical Computing Documentation Team
+site_name: Computação Física com ESP32 e MicroPython
+site_description: Um guia abrangente sobre computação física usando microcontrolador ESP32 e programação MicroPython
+site_author: Equipe de Documentação Computação Física
 site_url: https://esp32-micropython-guide.readthedocs.io/
 
 repo_url: https://github.com/your-username/esp32-micropython-guide
@@ -9,20 +9,20 @@ edit_uri: edit/main/docs/
 
 theme:
   name: material
-  language: en
+  language: pt
   palette:
     - scheme: default
       primary: indigo
       accent: blue
       toggle:
         icon: material/brightness-7
-        name: Switch to dark mode
+        name: Mudar para modo escuro
     - scheme: slate
       primary: indigo
       accent: blue
       toggle:
         icon: material/brightness-4
-        name: Switch to light mode
+        name: Mudar para modo claro
   font:
     text: Roboto
     code: Roboto Mono
@@ -80,45 +80,45 @@ plugins:
       separator: '[\s\-,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])'
 
 nav:
-  - Home: index.md
-  - Getting Started:
-    - Introduction: getting-started/introduction.md
-    - Setup Environment: getting-started/setup-environment.md
-    - First Project: getting-started/first-project.md
-  - Fundamentals:
-    - ESP32 Overview: fundamentals/esp32-overview.md
-    - MicroPython Basics: fundamentals/micropython-basics.md
-    - GPIO Pins: fundamentals/gpio-pins.md
-    - Digital I/O: fundamentals/digital-io.md
-    - Analog I/O: fundamentals/analog-io.md
+  - Início: index.md
+  - Primeiros Passos:
+    - Introdução: getting-started/introduction.md
+    - Configurar Ambiente: getting-started/setup-environment.md
+    - Primeiro Projeto: getting-started/first-project.md
+  - Fundamentos:
+    - Visão Geral ESP32: fundamentals/esp32-overview.md
+    - Básicos MicroPython: fundamentals/micropython-basics.md
+    - Pinos GPIO: fundamentals/gpio-pins.md
+    - E/S Digital: fundamentals/digital-io.md
+    - E/S Analógica: fundamentals/analog-io.md
     - PWM: fundamentals/pwm.md
-  - Sensors:
-    - Temperature Sensors: sensors/temperature-sensors.md
-    - Light Sensors: sensors/light-sensors.md
-    - Motion Sensors: sensors/motion-sensors.md
-    - Ultrasonic Distance: sensors/ultrasonic.md
-  - Actuators:
+  - Sensores:
+    - Sensores Temperatura: sensors/temperature-sensors.md
+    - Sensores Luz: sensors/light-sensors.md
+    - Sensores Movimento: sensors/motion-sensors.md
+    - Distância Ultrassônica: sensors/ultrasonic.md
+  - Atuadores:
     - LEDs: actuators/leds.md
-    - Motors: actuators/motors.md
+    - Motores: actuators/motors.md
     - Servos: actuators/servos.md
     - Buzzer: actuators/buzzer.md
-  - Communication:
+  - Comunicação:
     - WiFi: communication/wifi.md
     - Bluetooth: communication/bluetooth.md
     - MQTT: communication/mqtt.md
-    - HTTP Requests: communication/http-requests.md
-  - Projects:
-    - Weather Station: projects/weather-station.md
-    - Smart Home Controller: projects/smart-home.md
-    - IoT Dashboard: projects/iot-dashboard.md
-    - Robot Car: projects/robot-car.md
-  - Tools:
-    - Wokwi Simulator: tools/wokwi-guide.md
-    - Tinkercad Circuits: tools/tinkercad-guide.md
-    - Development Tools: tools/development-tools.md
-  - Reference:
-    - Pin Reference: reference/pin-reference.md
-    - Library Reference: reference/library-reference.md
-  - Troubleshooting:
-    - Common Issues: troubleshooting/common-issues.md
-    - Debugging: troubleshooting/debugging.md
+    - Requisições HTTP: communication/http-requests.md
+  - Projetos:
+    - Estação Meteorológica: projects/weather-station.md
+    - Controlador Casa Inteligente: projects/smart-home.md
+    - Painel IoT: projects/iot-dashboard.md
+    - Carrinho Robô: projects/robot-car.md
+  - Ferramentas:
+    - Simulador Wokwi: tools/wokwi-guide.md
+    - Circuitos Tinkercad: tools/tinkercad-guide.md
+    - Ferramentas Desenvolvimento: tools/development-tools.md
+  - Referência:
+    - Referência Pinos: reference/pin-reference.md
+    - Referência Bibliotecas: reference/library-reference.md
+  - Solução de Problemas:
+    - Problemas Comuns: troubleshooting/common-issues.md
+    - Depuração: troubleshooting/debugging.md

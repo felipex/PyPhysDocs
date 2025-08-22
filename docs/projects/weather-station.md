@@ -1,47 +1,47 @@
-# Weather Station Project
+# Projeto Estação Meteorológica
 
-<div class="difficulty-badge difficulty-intermediate">Intermediate</div>
+<div class="difficulty-badge difficulty-intermediate">Intermediário</div>
 
-Build a complete weather monitoring station that measures temperature, humidity, pressure, and light levels, then sends data to the cloud for remote monitoring and historical analysis.
+Construa uma estação de monitoramento meteorológico completa que mede temperatura, umidade, pressão e níveis de luz, enviando dados para a nuvem para monitoramento remoto e análise histórica.
 
-## Project Overview
+## Visão Geral do Projeto
 
-**What you'll build**: A comprehensive weather station with multiple sensors, local display, and cloud connectivity.
+**O que você construirá**: Uma estação meteorológica abrangente com múltiplos sensores, display local e conectividade na nuvem.
 
-**Skills you'll learn**:
-- Multi-sensor integration
-- I2C communication
-- Data logging and visualization
-- Cloud IoT services
-- Time-based measurements
-- OLED display control
+**Habilidades que você aprenderá**:
+- Integração multi-sensores
+- Comunicação I2C
+- Registro e visualização de dados
+- Serviços IoT em nuvem
+- Medições baseadas em tempo
+- Controle de display OLED
 
-**Estimated time**: 4-6 hours
+**Tempo estimado**: 4-6 horas
 
-### Components Required
+### Componentes Necessários
 
 <div class="hw-requirements">
 
-**Essential Components:**
-- ESP32 development board
-- DHT22 temperature/humidity sensor
-- BMP280 pressure sensor
-- LDR (Light Dependent Resistor)
-- 0.96" OLED display (SSD1306)
-- 10kΩ resistor (for LDR)
-- Breadboard and jumper wires
+**Componentes Essenciais:**
+- Placa de desenvolvimento ESP32
+- Sensor de temperatura/umidade DHT22
+- Sensor de pressão BMP280
+- LDR (Resistor Dependente de Luz)
+- Display OLED 0.96" (SSD1306)
+- Resistor 10kΩ (para o LDR)
+- Protoboard e fios jumper
 
-**Optional Enhancements:**
-- Real-time clock module (DS3231)
-- microSD card module for local logging
-- Solar panel for outdoor deployment
-- Weatherproof enclosure
+**Melhorias Opcionais:**
+- Módulo relógio tempo real (DS3231)
+- Módulo cartão microSD para registro local
+- Painel solar para instalação externa
+- Gabinete à prova de intempéries
 
 </div>
 
-## Circuit Diagram
+## Diagrama do Circuito
 
-The weather station uses I2C for most sensors, minimizing pin usage and simplifying connections.
+A estação meteorológica usa I2C para a maioria dos sensores, minimizando o uso de pinos e simplificando as conexões.
 
 ```svg
 <svg width="700" height="500" viewBox="0 0 700 500" xmlns="http://www.w3.org/2000/svg">
